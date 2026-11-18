@@ -1,32 +1,26 @@
-# Bendcraft — Conduit & Trade Calculator
+# Bendcraft — Conduit Bending Calculator
 
-A mobile-friendly field calculator for electricians. Bendcraft is a static HTML/CSS/JavaScript application with no server or build dependencies.
+A mobile-friendly conduit bending calculator for electricians. Bendcraft is a static HTML/CSS/JavaScript application with no server or build dependencies.
 
 ## Features
 
-- **Black / white / red** theme across the home hub, calculators, bottom app bar and touch keypad
-
 - Offset, rolling offset, 3-point and 4-point saddle, 90° stub-up, back-to-back 90s, kick 90, and segmented bend calculations
 - Inches and millimeters, with fractional-inch display
-- Construction calculator for feet, inches, fractions, conversions, area, volume, rise/run, and equal spacing
-- Saved bend calculations and calculator tape using your browser's local storage
-- iPhone-friendly layout and **Add to Home Screen** support
-- Persistent bottom navigation between Home, Bending Calculator, and Workman's Calculator, with the active tab highlighted
-- A dedicated Home hub for launching existing and future field tools
-- Built-in touch keypad for both calculators with large number buttons, backspace, clear, next-field navigation, and one-tap common fractions (plus optional sixteenths)
-- Unit-entry buttons in the trade calculator; on touchscreens, measurement fields use the app keypad instead of invoking the phone keyboard
+- Saved bend calculations using your browser's local storage
+- Built-in touch keypad with large number buttons, backspace, clear, next-field navigation, and one-tap common fractions — no phone keyboard needed
+- iPhone-friendly layout and **Add to Home Screen** support; the app opens straight into the bending calculator
 
 ## Run locally
 
-Open `home.html` to start from the app hub, or open `index.html` for the bending calculator. For full browser features (especially clipboard, manifest, and installability), run a local static web server or host the site with HTTPS.
+Open `index.html`. For full browser features (especially clipboard, manifest, and installability), run a local static web server or host the site with HTTPS.
 
 ## Publish with GitHub Pages
 
-1. Create a GitHub repository named `Bendcraft` and upload the **files in this folder** to its root (not the ZIP itself).
+1. Upload the **files in this folder** to the root of the `Bendcraft` repository (not the ZIP itself).
 2. On GitHub, open the repository's **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**. Select the `main` branch, `/ (root)`, and click **Save**.
-4. Once deployment completes, the repository URL will typically be `https://YOUR-USERNAME.github.io/Bendcraft/`.
-5. On iPhone, open the site in Safari and choose **Share → Add to Home Screen**. Installed Bendcraft opens the Home hub; the bottom bar switches between tools.
+4. Once deployment completes, the site is at `https://YOUR-USERNAME.github.io/Bendcraft/`.
+5. On iPhone, open the site in Safari and choose **Share → Add to Home Screen**.
 
 The site uses relative file paths, so it works at a GitHub Pages project URL as well as the root of a domain.
 
@@ -34,12 +28,11 @@ The site uses relative file paths, so it works at a GitHub Pages project URL as 
 
 | File | Purpose |
 | --- | --- |
-| `home.html` | App launcher/home hub for current and future tools |\n| `app-tabs.css` | Shared fixed bottom navigation with iPhone safe-area support |\n| `index.html` | Conduit-bending calculator interface |
+| `index.html` | Conduit-bending calculator interface |
 | `app.js` | Bend calculation logic and saved calculations |
-| `calculator.html` | Construction calculator interface |
-| `trade-math.js` | Mixed-unit measurement math |
-| `trade-ui.js` | Construction calculator interactions and tape |
-| `measurement-keypad.js` | Shared touch-first number, unit, and quick-fraction entry |\n| `measurement-keypad.css` | Shared keypad layout and tap-target styling |\n| `manifest.json` | Web app metadata |
+| `measurement-keypad.js` | Touch-first number and quick-fraction entry |
+| `measurement-keypad.css` | Keypad layout and tap-target styling |
+| `manifest.json` | Web app metadata |
 | `.nojekyll` | Bypass unnecessary Jekyll processing on GitHub Pages |
 
 ## Field accuracy
