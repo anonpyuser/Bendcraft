@@ -1,9 +1,26 @@
 {
-  "name": "Bendcraft — Conduit Bending",
+  "name": "Bendcraft \u2014 Conduit Bending",
   "short_name": "Bendcraft",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#050505",
   "theme_color": "#050505",
-  "scope": "./"
+  "scope": "./",
+  "icons": [
+    {
+      "src": "bendcraft-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "bendcraft-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "bendcraft-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
